@@ -1,2 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite"><test verbose="2" preserve-order="true" name="D:/SQA_COURSE_Work/UCSCDay05/target"><classes/></test></suite>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test parallel="methods" thread-count="2" verbose="2" preserve-order="true" name="D:/SQA_COURSE_Work/UCSCDay05/target">
+        <classes>
+            <class name="pom.tests.EbaySearchTest">
+                <methods>
+                    <include name="mobileSearchTest"/>
+                    <include name="dressResultTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
